@@ -1,0 +1,9 @@
+streamlit>=1.46
+numpy
+scipy
+pandas
+matplotlib
+altair
+openpyxl
+python-docx
+pypandoc_binary
